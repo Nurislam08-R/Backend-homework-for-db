@@ -1,0 +1,2 @@
+sqlalchemy>=2.0.48
+alembic>=1.11.0
