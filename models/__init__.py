@@ -1,7 +1,5 @@
-from .user import User
+﻿from .user import User
 from .task import Task
-from .tag import Tag
-from .task_tag import task_tags
-from .profile import Profile
+from .category import Category
 
-__all__ = ["User", "Task", "Tag", "task_tags", "Profile"]
+__all__ = ["User", "Task", "Category"]
